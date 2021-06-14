@@ -3,7 +3,7 @@
 - W, A, S, D
 
 ### obstacle
-- Array map
+- Array map maze
 
 ### scoring 
 - 1 point gained for every Coin Collected
