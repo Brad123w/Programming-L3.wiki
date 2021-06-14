@@ -1,15 +1,17 @@
-## #Poka dot
+## The-Hunt
 movement
--mouse pointer movement for the player
+-W, A, S, D
 
-### obstical
--Objects that are flying around everywhere varying of size
+### obstacle
+-Array map
 
 ### scoring 
--1 point gained for every ball smaller than you. that you consume
-
+-1 point gained for every Coin Collected
 ### lives
-- 1 life
+- Only one life
+### How you can lose a life
+- Red arrow chasing you
+that speeds up each coin collected
 
 ### levels
--the size of the balls increase
+- the Array changes and coins needed increases 
