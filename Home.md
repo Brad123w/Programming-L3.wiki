@@ -1,12 +1,12 @@
 ## The-Hunt
 movement
--W, A, S, D
+- W, A, S, D
 
 ### obstacle
--Array map
+- Array map
 
 ### scoring 
--1 point gained for every Coin Collected
+- 1 point gained for every Coin Collected
 ### lives
 - Only one life
 ### How you can lose a life
