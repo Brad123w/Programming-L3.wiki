@@ -15,3 +15,5 @@ that speeds up each coin collected
 
 ### levels
 - the Array changes and coins needed increases 
+
+ 
